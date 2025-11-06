@@ -5,7 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "jax>=0.8.0"
+    "jax>=0.8.0",
+    "ott-jax>=0.6.0",
 ]
 
 [dependency-groups]
